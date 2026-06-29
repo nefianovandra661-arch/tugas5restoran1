@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasa Nusantara</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🍽️ Rasa Nusantara</h1>
+        <p>Restoran dengan Cita Rasa Indonesia</p>
+    </header>
+
+    <!-- PENCARIAN -->
+    <section class="search">
+        <input type="text" id="searchInput"
+            placeholder="Cari menu..."
+            onkeyup="cariMenu()">
+    </section>
+
+    <!-- DAFTAR MENU -->
+    <section id="menuPage">
+
+        <div class="container">
+
+            <div class="card">
+                <img src="img/download.jpg" alt="">
+                <h2>Nasi Goreng</h2>
+                <p>Harga : Rp25.000</p>
+
+                <button onclick="bukaForm('Nasi Goreng','25000')">
+                    Pesan
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="img/download (1).jpg" alt="">
+                <h2>Mie Ayam</h2>
+                <p>Harga : Rp18.000</p>
+
+                <button onclick="bukaForm('Mie Ayam','18000')">
+                    Pesan
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="img/download (2).jpg" alt="">
+                <h2>Ayam Bakar</h2>
+                <p>Harga : Rp30.000</p>
+
+                <button onclick="bukaForm('Ayam Bakar','30000')">
+                    Pesan
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="img/download (3).jpg" alt="">
+                <h2>Sate Ayam</h2>
+                <p>Harga : Rp28.000</p>
+
+                <button onclick="bukaForm('Sate Ayam','28000')">
+                    Pesan
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="img/download (4).jpg" alt="">
+                <h2>Bakso</h2>
+                <p>Harga : Rp20.000</p>
+
+                <button onclick="bukaForm('Bakso','20000')">
+                    Pesan
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="img/download (5).jpg" alt="">
+                <h2>Soto Ayam</h2>
+                <p>Harga : Rp22.000</p>
+
+                <button onclick="bukaForm('Soto Ayam','22000')">
+                    Pesan
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FORM RESERVASI -->
+    <section id="formPage" style="display:none;">
+
+        <div class="form-container">
+
+            <h2>Form Pemesanan</h2>
+
+            <label>Nama Pemesan</label>
+            <input type="text" id="nama" placeholder="Masukkan Nama">
+
+            <label>Menu</label>
+            <input type="text" id="menu" readonly>
+
+            <label>Harga</label>
+            <input type="text" id="harga" readonly>
+
+            <label>Jam Reservasi</label>
+
+            <select id="jam">
+                <option>10.00</option>
+                <option>12.00</option>
+                <option>14.00</option>
+                <option>18.00</option>
+                <option>20.00</option>
+            </select>
+
+            <h2>Pilih Meja</h2>
+
+            <div class="meja">
+
+                <div class="seat">01</div>
+                <div class="seat">02</div>
+                <div class="seat">03</div>
+                <div class="seat">04</div>
+
+                <div class="seat">05</div>
+                <div class="seat">06</div>
+                <div class="seat">07</div>
+                <div class="seat">08</div>
+
+                <div class="seat">09</div>
+                <div class="seat">10</div>
+                <div class="seat">11</div>
+                <div class="seat">12</div>
+
+            </div>
+
+            <h3 id="pilihMeja">
+                Meja Dipilih : -
+            </h3>
+
+            <div class="btn-group">
+
+                <button onclick="kembali()" class="btn-kembali">
+                    Kembali
+                </button>
+
+                <button onclick="pesan()" class="btn-pesan">
+                    Konfirmasi Pesanan
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

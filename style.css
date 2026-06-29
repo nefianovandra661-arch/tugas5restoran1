@@ -1,0 +1,353 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:#ef7d16;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* ================= SEARCH ================= */
+
+.search{
+    display:flex;
+    justify-content:center;
+    margin:30px;
+}
+
+.search input{
+
+    width:60%;
+    padding:15px;
+    border-radius:40px;
+    border:1px solid #ccc;
+    font-size:18px;
+    outline:none;
+
+}
+
+/* ================= CARD MENU ================= */
+
+.container{
+
+    width:95%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+
+    margin-bottom:50px;
+
+}
+
+.card{
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+.card h2{
+
+    text-align:center;
+    margin-top:20px;
+    font-size:35px;
+
+}
+
+.card p{
+
+    text-align:center;
+    font-size:25px;
+    margin:15px;
+
+}
+
+.card button{
+
+    display:block;
+
+    margin:20px auto;
+
+    width:150px;
+
+    padding:12px;
+
+    border:none;
+
+    background:#ef7d16;
+
+    color:white;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+.card button:hover{
+
+    background:#d86f10;
+
+}
+
+/* ================= FORM ================= */
+
+.form-container{
+
+    width:70%;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+.form-container h2{
+
+    margin-bottom:20px;
+
+}
+
+.form-container label{
+
+    display:block;
+
+    margin-top:20px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.form-container input,
+.form-container select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:10px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+}
+
+/* ================= PILIH MEJA ================= */
+
+.meja{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,90px);
+
+    gap:20px;
+
+    justify-content:center;
+
+    margin-top:30px;
+
+}
+
+.seat{
+
+    width:90px;
+
+    height:90px;
+
+    background:#4CAF50;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.seat:hover{
+
+    background:#388E3C;
+
+}
+
+.selected{
+
+    background:#2196F3 !important;
+
+}
+
+/* ================= MEJA TERPILIH ================= */
+
+#pilihMeja{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:#444;
+
+}
+
+/* ================= BUTTON ================= */
+
+.btn-group{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.btn-pesan,
+.btn-kembali{
+
+    width:220px;
+
+    padding:15px;
+
+    border:none;
+
+    color:white;
+
+    font-size:18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+.btn-pesan{
+
+    background:#ef7d16;
+
+}
+
+.btn-pesan:hover{
+
+    background:#d86f10;
+
+}
+
+.btn-kembali{
+
+    background:#777;
+
+}
+
+.btn-kembali:hover{
+
+    background:#555;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.search input{
+
+    width:90%;
+
+}
+
+.form-container{
+
+    width:95%;
+
+}
+
+.meja{
+
+    grid-template-columns:repeat(2,90px);
+
+}
+
+.card h2{
+
+    font-size:28px;
+
+}
+
+.card p{
+
+    font-size:20px;
+
+}
+
+header h1{
+
+    font-size:35px;
+
+}
+
+}
